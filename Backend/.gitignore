@@ -1,0 +1,6 @@
+/node_modules
+# Uploaded ZIP files
+uploads/
+
+# Extracted repositories
+extracted/
